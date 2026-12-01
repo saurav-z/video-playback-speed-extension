@@ -1,0 +1,161 @@
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  background: #171a18;
+  color: #f1f3ed;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  background-color: #171a18;
+  background-image: linear-gradient(135deg, rgba(200, 237, 96, 0.07), transparent 44%);
+}
+
+button {
+  color: inherit;
+  font: inherit;
+}
+
+.panel {
+  padding: 20px;
+}
+
+.topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: #a4ad9e;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.live-mark {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #c8ed60;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(200, 237, 96, 0.35);
+}
+
+.current {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 22px 0 15px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #343a34;
+}
+
+.rate {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 38px;
+  line-height: 1;
+  color: #c8ed60;
+}
+
+.rate span {
+  margin-left: 3px;
+  font-size: 20px;
+}
+
+.video-count {
+  max-width: 128px;
+  color: #a4ad9e;
+  font-size: 11px;
+  text-align: right;
+}
+
+.stepper {
+  display: grid;
+  grid-template-columns: 38px 1fr 38px;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.step-button {
+  height: 34px;
+  border: 1px solid #414840;
+  border-radius: 5px;
+  background: #232824;
+  color: #c8ed60;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.step-button:hover,
+.preset:hover {
+  border-color: #c8ed60;
+}
+
+.step-label {
+  color: #a4ad9e;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 10px;
+  text-align: center;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+
+.preset {
+  min-height: 35px;
+  border: 1px solid #343a34;
+  border-radius: 5px;
+  background: #202420;
+  color: #e5e9df;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.preset.active {
+  border-color: #c8ed60;
+  background: #c8ed60;
+  color: #171a18;
+  font-weight: 500;
+}
+
+.preset:last-child {
+  color: #a4ad9e;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+.status {
+  min-height: 14px;
+  margin: 13px 0 0;
+  color: #a4ad9e;
+  font-size: 10px;
+}
+
+.status.error {
+  color: #ff9a82;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

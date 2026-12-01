@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Video Speed Points",
+  "version": "1.0.0",
+  "description": "Set playback speed on videos with quick preset controls.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Video Speed Points",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
